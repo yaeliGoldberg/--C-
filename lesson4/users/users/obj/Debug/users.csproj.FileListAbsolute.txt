@@ -1,0 +1,10 @@
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\bin\Debug\users.exe.config
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\bin\Debug\users.exe
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\bin\Debug\users.pdb
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.csproj.AssemblyReference.cache
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.Form1.resources
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.Properties.Resources.resources
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.csproj.GenerateResource.cache
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.csproj.CoreCompileInputs.cache
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.exe
+Z:\יד תשפו\גולדברג פנינה\c#\lesson4\users\users\obj\Debug\users.pdb
